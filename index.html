@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Circuit — Prototype de course 3D</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="hud" class="hidden">
+      <div class="hud-item"><span>Vitesse</span><strong id="speed">0</strong><small>km/h</small></div>
+      <div class="hud-item"><span>Tour</span><strong id="lap">1</strong></div>
+      <div class="hud-item"><span>Temps</span><strong id="time">0:00.000</strong></div>
+      <div class="hud-item"><span>Meilleur tour</span><strong id="best">--</strong></div>
+      <div class="hud-item"><span>Position</span><strong id="rank">1/2</strong></div>
+      <div class="hud-item nitro-item">
+        <span>Nitro</span>
+        <div class="nitro-track"><div id="nitro-fill"></div></div>
+      </div>
+    </div>
+    <canvas id="minimap" class="hidden" width="180" height="180"></canvas>
+    <div id="countdown" class="hidden">3</div>
+    <div id="overlay">
+      <div class="panel">
+        <p class="eyebrow">Vertical slice 3D / WebXR</p>
+        <h1>Neon Circuit</h1>
+        <p>Une course arcade plus rapide avec drift, nitro, IA dynamique, décor et minimap.</p>
+        <ul>
+          <li><strong>Clavier :</strong> W/A/S/D ou flèches pour conduire, Espace pour drift, Shift pour nitro, R pour recommencer.</li>
+          <li><strong>VR :</strong> sticks pour conduire, gâchettes pour accélérer/freiner, poignées pour drift/nitro.</li>
+        </ul>
+        <button id="start">Lancer la course</button>
+        <div id="vr-button"></div>
+      </div>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
