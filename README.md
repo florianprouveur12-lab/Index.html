@@ -17,17 +17,20 @@ Ouvrir `http://localhost:8080`. Three.js est chargé depuis un CDN, une connexio
 - `W` ou flèche haut : accélérer
 - `S` ou flèche bas : freiner / reculer
 - `A` et `D` ou flèches gauche/droite : diriger
+- `Espace` : drift
+- `Shift` : nitro
 - `R` : recommencer
 
 ## VR
 
-Utiliser le bouton VR de la page avec un navigateur compatible WebXR. La VR nécessite un contexte sécurisé, comme `localhost` ou HTTPS. Les sticks et gâchettes des contrôleurs sont pris en charge.
+Utiliser le bouton VR de la page avec un navigateur compatible WebXR. La VR nécessite un contexte sécurisé, comme `localhost` ou HTTPS. Les sticks et gâchettes des contrôleurs sont pris en charge ; les poignées activent le drift et le nitro.
 
 ## Contenu
 
-- Circuit fermé avec barrières et marquages
-- Voiture joueur et adversaire IA
-- Physique de conduite arcade
+- Circuit fermé avec barrières, marquages, arbres et montagnes
+- Voiture joueur avec flames de nitro et adversaire IA dynamique
+- Physique de conduite arcade avec drift et nitro rechargeable
+- Compte à rebours au départ
 - Détection de sortie de piste et retour automatique
-- Chrono, meilleur tour, tours et position
-- Rendu PBR, ombres et tone mapping
+- Chrono, meilleur tour, tours, position et minimap
+- Rendu PBR, ombres, tone mapping et effet de vitesse sur la caméra
